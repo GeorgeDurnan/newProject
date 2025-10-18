@@ -1,0 +1,26 @@
+html{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    background-color: brown;
+    text-align: center;
+    max-width: 100%;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: left;
+}
+.title{
+    font-size: 5rem;
+}
+.showcase{
+    height: 20rem;
+}
+#showcase{
+    display: flex;
+    max-width: 100%;
+}
+
+footer{
+    background-color: maroon;
+}
