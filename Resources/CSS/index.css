@@ -1,26 +1,83 @@
-html{
+* {
+    text-align: center;
+}
+
+html {
     font-family: 'Times New Roman', Times, serif;
     font-size: 16px;
     background-color: brown;
     text-align: center;
     max-width: 100%;
 }
-nav{
+
+nav div {
     display: flex;
     justify-content: space-around;
-    align-items: left;
 }
-.title{
-    font-size: 5rem;
+
+.title {
+    font-size: 4rem;
+    display: inline-flex;
+    gap: 2rem;
 }
-.showcase{
+
+.showcase {
+    flex: 1 1 100%;       /* default: full width */
+    max-width: 100%;
     height: 20rem;
+    box-sizing: border-box;
 }
-#showcase{
+
+#showcase {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
     max-width: 100%;
 }
 
-footer{
+footer {
     background-color: maroon;
+}
+
+/* Small devices (phones, under 600px) */
+@media (max-width: 600px) {
+    .showcase {
+        width: 100%;
+    }
+
+    nav img {
+        display: none;
+
+    }
+}
+
+/* Medium devices (tablets, 600px–900px) */
+@media (min-width: 600px) and (max-width: 900px) {
+
+    /* styles for tablets */
+    #showcase {
+        flex: 1 1 100%;
+    }
+}
+
+
+/* Large devices (desktops, 900px–1200px) */
+@media (min-width: 900px) and (max-width: 1200px) {
+
+    /* styles for smaller desktops/laptops */
+    .showcase {
+        flex: 1 1 45%;     /* two items per row */
+        max-width: 45%;
+    }
+}
+
+/* Extra large devices (wide screens, TVs, etc.) */
+@media (min-width: 1200px) {
+
+    /* styles for large desktops and wide screens */
+    .showcase {
+        flex: 1 1 45%;     /* two items per row */
+        max-width: 45%;
+    }
 }
